@@ -21,8 +21,10 @@ Abbiamo utilizzato il Muse2 per rilevare la concentrazione del soggetto che lo i
 
 **Alphabot**
 
-(foto) 
+<img src = "https://github.com/elisaBessone/PCTO_GameAbility/blob/main/img/vlcsnap-2022-02-10-19h16m45s735.png" width = 250 ></img>
 Utilizzo del robot Alphabot per consentire all'utente di muoversi nella stanza grazie ai segnali che riceva dal Muse2.
 
+## Risultato dopo riconoscimento del colore
+<img src = "https://github.com/elisaBessone/PCTO_GameAbility/blob/main/img/vlcsnap-2022-02-10-20h53m55s914.png" width = 250 ></img>
 
 
