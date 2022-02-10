@@ -1,5 +1,6 @@
-# PCTO - RoboTech image::
-<img src = "https://github.com/elisaBessone/PCTO_GameAbility/blob/main/logo/logo.png" width = 300 height = 300></img>
+# PCTO - RoboTech 
+
+<img src = "https://github.com/elisaBessone/PCTO_GameAbility/blob/main/logo/logo.png" width = 250 height = 250></img>
 # Problema
 > Ci siamo immedesimati in una persona con disabilità fisiche come la paralisi dal collo in giù, quindi una persona incapace di muoversi autonomamente e di svolgere `attività quotidiane` e non.
 
