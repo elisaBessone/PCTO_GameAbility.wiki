@@ -1,6 +1,5 @@
 # PCTO - RoboTech 
-
-<img src = "https://github.com/elisaBessone/PCTO_GameAbility/blob/main/logo/logo.png" width = 250 height = 250></img>
+<img src = "https://github.com/elisaBessone/PCTO_GameAbility/blob/main/img/logo.png" width = 250 height = 250></img>
 # Problema
 > Ci siamo immedesimati in una persona con disabilità fisiche come la paralisi dal collo in giù, quindi una persona incapace di muoversi autonomamente e di svolgere `attività quotidiane` e non.
 
@@ -14,10 +13,16 @@ Il tutto è possibile grazie a tecnologie domotiche della casa e soprattutto al 
 ***
 
 # Tecnologie
-**Alphabot**
-(foto)
 
 **Muse2**
-(foto)
+
+<img src = "https://github.com/elisaBessone/PCTO_GameAbility/blob/main/img/Screen-Shot-2019-10-08-at-11.35.23-AM.png" width = 250 ></img>
+Abbiamo utilizzato il Muse2 per rilevare la concentrazione del soggetto che lo indossa e il movimento verso destra o sinistra della testa grazie ai sensori posizionati su di esso che lavorano tramite le onde cerebrali.
+
+**Alphabot**
+
+(foto) 
+Utilizzo del robot Alphabot per consentire all'utente di muoversi nella stanza grazie ai segnali che riceva dal Muse2.
+
 
 
